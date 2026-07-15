@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="Portfolio.css">
+</head>
+<body>
+    <header class="navbar">
+        <h2 class="logo">My Portfolio</h2>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#resume">Resume</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <img src="MyPic'.jpeg" alt="My Photo" class="profile-img">
+        <h1> Assalam O Alaikum , I'm <span>Zafeer</span> </h1>
+        <p>Web Developer | Designer </p>
+        <a href="#contact" class="btn">Contact Me</a>
+    </section>
+
+    <section id="about" class="section">
+        <h2>About Me</h2>
+        <p>I'm a passionate developer who loves building clean, responsive websites and solving real-world problems through code. I enjoy learning new technologies and turning ideas into reality.</p>
+    </section>
+
+    <section id="skills" class="section">
+        <h2> My Skills</h2>
+        <div class="skills-grid">
+            <div class="skills-card">HTML</div>
+            <div class="skills-card">CSS</div>
+            <div class="skills-card">JavaScript</div>
+            <div class="skills-card">Python</div>
+            <div class="skills-card">Git & GitHub</div>
+            <div class="skills-card">Responsive Design</div>
+        </div>
+    </section>
+
+    <section id="projects" class="section">
+        <h2> My Projects</h2>
+        <div class="projects-grid">
+            <div class="project-card">
+                <h3>Project 1</h3>
+                <p>A short description of this project and what it does.</p>
+                <a href="#" target="_blank">View project</a>
+            </div>
+            <div class="project-card">
+                <h3>Project 2</h3>
+                <p>A short description of this project and what it does.</p>
+                <a href="#" target="_blank">View project</a>
+            </div>
+            <div class="project-card">
+                <h3>Project 3</h3>
+                <p>A short description of this project and what it does.</p>
+                <a href="#" target="_blank">View project</a>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section id="resume" class="section">
+        <h2>Resume</h2>
+        <p>Download my resume to know more about my experience and education.</p>
+        <a href="resume.pdf" class="btn" download>Download Resume</a>
+    </section>
+
+    <section id="contact" class="section">
+        <h2>Contact Me</h2>
+        <form class="contact-form">
+            <input type="text" placeholder="Your name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" rows="5" required></textarea>
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2026 zafeer Bhatti. All rights reserved.</p>
+        <div class="social-links">
+            <a href="#">GitHub</a>
+            <a href="#">LinkedIn</a>
+            <a href="#">Instagram</a>
+        </div>
+    </footer>
+
+    <script src="Portfolio.js"></script>
+    
+</body>
+</html>
